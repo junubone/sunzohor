@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Sunzohor shopping cart. Review items, apply promo codes, and proceed to checkout. Fast delivery in Juba, South Sudan.">
+  <title>Shopping Cart — Sunzohor</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announcement-bar" role="banner">
+  <div class="announcement-track" aria-hidden="true">
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off</span>
+    <span class="announcement-item">💵 Cash on Delivery Available</span>
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off</span>
+    <span class="announcement-item">💵 Cash on Delivery Available</span>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo" aria-label="Sunzohor Home">
+      <div class="logo-mark" aria-hidden="true">☀️</div>
+      <div><span class="logo-text">Sunzohor</span><span class="logo-sub">Juba, South Sudan 🇸🇸</span></div>
+    </a>
+    <div class="navbar-links" role="list">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="shop.html?cat=car">🚗 Car</a>
+      <a href="shop.html?cat=baby">👶 Baby</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="navbar-search">
+      <span class="search-icon">🔍</span>
+      <input type="search" id="navSearch" placeholder="Search products..." aria-label="Search">
+    </div>
+    <div class="navbar-actions">
+      <a href="#" class="navbar-icon-btn" aria-label="Wishlist">🤍<span class="count-badge wishlist-count" style="display:none">0</span></a>
+      <a href="cart.html" class="navbar-icon-btn active" aria-label="Cart" aria-current="page">🛒<span class="count-badge cart-count" style="display:none">0</span></a>
+    </div>
+    <button class="navbar-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="shop.html">🛍️ Shop</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="contact.html">📞 Contact</a>
+  </div>
+</div>
+
+<main style="padding-top:var(--navbar-h);">
+  <div class="container cart-page">
+
+    <!-- Page Title -->
+    <div style="margin-bottom:var(--space-8);">
+      <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:900;margin-bottom:var(--space-2);">
+        🛒 Your Cart
+      </h1>
+      <p style="color:var(--clr-text-2);" id="cartSubtitle">Loading your items...</p>
+    </div>
+
+    <div class="cart-layout" id="cartLayout">
+      <!-- Populated by JS -->
+    </div>
+
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-mark">☀️</div><span class="logo-text">Sunzohor</span></div>
+        <p>Juba's premier online store for viral products.</p>
+        <address style="font-style:normal;"><p style="font-size:.85rem;color:var(--clr-text-3);">📍 Juba, South Sudan 🇸🇸</p></address>
+        <div class="footer-social"><a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="WhatsApp">💬</a></div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html?cat=car">🚗 Car</a></li><li><a href="shop.html?cat=baby">👶 Baby</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html#faq">FAQ</a></li><li><a href="contact.html#shipping">Shipping</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sunzohor. Made with ❤️ in Juba 🇸🇸</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const { formatCurrency, handlePromoCode } = window.SUNZOHOR.products;
+  let promoDiscount = null;
+
+  function renderCart() {
+    const items   = window.SUNZOHOR.cart.getEnrichedItems();
+    const total   = window.SUNZOHOR.cart.total();
+    const count   = window.SUNZOHOR.cart.count();
+    const layout  = document.getElementById('cartLayout');
+    const subtitle = document.getElementById('cartSubtitle');
+
+    subtitle.textContent = count > 0
+      ? `${count} item${count !== 1 ? 's' : ''} in your cart`
+      : 'Your cart is empty';
+
+    if (items.length === 0) {
+      layout.innerHTML = `
+        <div style="grid-column:1/-1;text-align:center;padding:4rem 2rem;">
+          <div style="font-size:5rem;margin-bottom:1.5rem;">🛒</div>
+          <h2 style="font-family:var(--font-display);font-size:1.75rem;font-weight:800;margin-bottom:1rem;">Your cart is empty</h2>
+          <p style="color:var(--clr-text-2);margin-bottom:2rem;">Looks like you haven't added anything yet.</p>
+          <a href="shop.html" class="btn btn-primary btn-lg">Browse Products →</a>
+        </div>`;
+      return;
+    }
+
+    const delivery   = total >= 50 ? 0 : 8;
+    const promoAmt   = promoDiscount
+      ? (promoDiscount.type === 'percent'
+          ? (total * promoDiscount.discount / 100)
+          : promoDiscount.discount)
+      : 0;
+    const finalTotal = Math.max(0, total - promoAmt + delivery);
+
+    layout.innerHTML = `
+      <!-- Cart Items -->
+      <div>
+        <div class="cart-main-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-4);">
+            <h2 style="font-family:var(--font-display);font-weight:800;font-size:1.1rem;">Cart Items</h2>
+            <button class="btn btn-ghost btn-sm" id="clearCartBtn">Clear All</button>
+          </div>
+          ${items.map(item => `
+            <div class="cart-item" data-id="${item.id}">
+              <div class="cart-item-img">${item.emoji}</div>
+              <div>
+                <div class="cart-item-name">${item.name}</div>
+                <div class="cart-item-meta">${formatCurrency(item.price)} each</div>
+                <div class="qty-stepper" style="margin-top:.75rem;width:fit-content;">
+                  <button class="qty-btn" data-action="dec" data-id="${item.id}" aria-label="Decrease">−</button>
+                  <input type="number" class="qty-num" value="${item.cartQty}" min="1" max="99" data-id="${item.id}" aria-label="Quantity" style="pointer-events:none;">
+                  <button class="qty-btn" data-action="inc" data-id="${item.id}" aria-label="Increase">+</button>
+                </div>
+              </div>
+              <div class="cart-item-price-area">
+                <div class="cart-item-price">${formatCurrency(item.lineTotal)}</div>
+                <button class="cart-item-remove" data-id="${item.id}" aria-label="Remove ${item.shortName} from cart">Remove</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+
+        <!-- Promo Code -->
+        <div style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-xl);padding:var(--space-5);margin-top:var(--space-4);">
+          <h3 style="font-family:var(--font-display);font-weight:700;font-size:.95rem;margin-bottom:var(--space-4);">🎁 Promo Code</h3>
+          <div class="promo-row">
+            <input type="text" class="form-input" id="promoInput" placeholder="Enter code (e.g. JUBA10)" aria-label="Promo code" value="${promoDiscount ? '' : ''}">
+            <button class="btn btn-outline" id="applyPromoBtn">Apply</button>
+          </div>
+          ${promoDiscount ? `<p style="margin-top:.75rem;font-size:.85rem;color:var(--clr-success);">✅ Code applied: ${promoDiscount.label} (−${formatCurrency(promoAmt)})</p>` : ''}
+          <p style="margin-top:.5rem;font-size:.75rem;color:var(--clr-text-3);">Try: JUBA10 · WELCOME · BABY20</p>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary-box">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal (${count} items)</span><span>${formatCurrency(total)}</span></div>
+        ${promoDiscount ? `<div class="summary-row" style="color:var(--clr-success)"><span>Promo Discount</span><span>−${formatCurrency(promoAmt)}</span></div>` : ''}
+        <div class="summary-row"><span>Delivery</span><span>${delivery === 0 ? '<span style="color:var(--clr-success)">FREE</span>' : formatCurrency(delivery)}</span></div>
+        ${delivery > 0 ? `<p style="font-size:.78rem;color:var(--clr-text-3);margin-top:-var(--space-2);">Add ${formatCurrency(50 - total)} more for free delivery!</p>` : ''}
+        <div class="summary-row total"><span>Total</span><strong>${formatCurrency(finalTotal)}</strong></div>
+
+        <a href="checkout.html" class="btn btn-primary w-full btn-lg" style="width:100%;margin-top:var(--space-5);justify-content:center;" id="checkoutBtn">
+          Proceed to Checkout →
+        </a>
+        <a href="shop.html" class="btn btn-ghost w-full btn-sm" style="width:100%;margin-top:var(--space-3);justify-content:center;">
+          Continue Shopping
+        </a>
+
+        <div style="margin-top:var(--space-5);padding-top:var(--space-4);border-top:1px solid var(--clr-border);">
+          <p style="font-size:.8rem;color:var(--clr-text-3);text-align:center;margin-bottom:var(--space-3);">Accepted Payments</p>
+          <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);justify-content:center;">
+            <span style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:8px;padding:4px 12px;font-size:.75rem;">📱 M-Pesa</span>
+            <span style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:8px;padding:4px 12px;font-size:.75rem;">📲 Airtel Money</span>
+            <span style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:8px;padding:4px 12px;font-size:.75rem;">💵 Cash on Delivery</span>
+          </div>
+        </div>
+      </div>
+    `;
+
+    /* Bind cart events */
+    document.querySelectorAll('.qty-btn[data-action]').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const id  = this.dataset.id;
+        const inc = this.dataset.action === 'inc';
+        const item = window.SUNZOHOR.cart.getItems().find(i => i.id === id);
+        if (item) {
+          window.SUNZOHOR.cart.updateQty(id, item.qty + (inc ? 1 : -1));
+          renderCart();
+        }
+      });
+    });
+
+    document.querySelectorAll('.cart-item-remove').forEach(btn => {
+      btn.addEventListener('click', function() {
+        window.SUNZOHOR.cart.remove(this.dataset.id);
+        renderCart();
+      });
+    });
+
+    document.getElementById('clearCartBtn')?.addEventListener('click', () => {
+      if (confirm('Clear all items from cart?')) {
+        window.SUNZOHOR.cart.clear();
+        renderCart();
+      }
+    });
+
+    document.getElementById('applyPromoBtn')?.addEventListener('click', () => {
+      const code = document.getElementById('promoInput')?.value.trim();
+      const result = handlePromoCode(code);
+      if (result) {
+        promoDiscount = result;
+        window.SUNZOHOR.ui.showToast({ title: '🎉 Promo applied!', message: result.label, type: 'success' });
+        renderCart();
+      } else {
+        window.SUNZOHOR.ui.showToast({ title: 'Invalid promo code', message: 'Try JUBA10, WELCOME, or BABY20', type: 'error' });
+      }
+    });
+  }
+
+  renderCart();
+  document.addEventListener('cart:updated', renderCart);
+});
+</script>
+</body>
+</html>

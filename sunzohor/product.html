@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View product details, features, and add to cart. Sunzohor — Juba's premier car accessories and baby products store.">
+  <title id="pageTitle">Product — Sunzohor</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announcement-bar" role="banner">
+  <div class="announcement-track" aria-hidden="true">
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off your first order</span>
+    <span class="announcement-item">🛡️ 30-Day Returns | 1-Year Warranty</span>
+    <span class="announcement-item">📞 WhatsApp: +211 920 000 000</span>
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off your first order</span>
+    <span class="announcement-item">🛡️ 30-Day Returns | 1-Year Warranty</span>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo" aria-label="Sunzohor Home">
+      <div class="logo-mark" aria-hidden="true">☀️</div>
+      <div><span class="logo-text">Sunzohor</span><span class="logo-sub">Juba, South Sudan 🇸🇸</span></div>
+    </a>
+    <div class="navbar-links" role="list">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="shop.html?cat=car">🚗 Car</a>
+      <a href="shop.html?cat=baby">👶 Baby</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="navbar-search">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input type="search" id="navSearch" placeholder="Search products..." aria-label="Search">
+    </div>
+    <div class="navbar-actions">
+      <a href="#" class="navbar-icon-btn" aria-label="Wishlist">🤍<span class="count-badge wishlist-count" style="display:none">0</span></a>
+      <a href="cart.html" class="navbar-icon-btn" aria-label="Cart">🛒<span class="count-badge cart-count" style="display:none">0</span></a>
+    </div>
+    <button class="navbar-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="shop.html">🛍️ Shop</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="contact.html">📞 Contact</a>
+  </div>
+</div>
+
+<main style="padding-top: var(--navbar-h);" id="productMain">
+  <div class="container product-detail">
+
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" style="font-size:.85rem; color:var(--clr-text-3); margin-bottom:var(--space-8);">
+      <a href="index.html" style="color:var(--clr-text-3);">Home</a>
+      <span style="margin:0 var(--space-2);">/</span>
+      <a href="shop.html" style="color:var(--clr-text-3);">Shop</a>
+      <span style="margin:0 var(--space-2);">/</span>
+      <span id="breadcrumbProduct" style="color:var(--clr-text);">Product</span>
+    </nav>
+
+    <!-- Product Grid -->
+    <div class="product-detail-grid" id="productDetailContent">
+      <!-- Loading state -->
+      <div class="product-gallery">
+        <div class="product-gallery-main skeleton" style="aspect-ratio:1; border-radius:var(--radius-2xl);"></div>
+      </div>
+      <div>
+        <div class="skeleton" style="height:2rem; width:60%; margin-bottom:1rem; border-radius:8px;"></div>
+        <div class="skeleton" style="height:1rem; width:40%; margin-bottom:2rem; border-radius:8px;"></div>
+        <div class="skeleton" style="height:3rem; width:50%; margin-bottom:2rem; border-radius:8px;"></div>
+        <div class="skeleton" style="height:8rem; border-radius:12px;"></div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div style="margin-top:var(--space-20);">
+      <div class="section-header" style="text-align:left; margin-bottom:var(--space-8);">
+        <div class="eyebrow"><span>🛍️</span> More Like This</div>
+        <h2 class="text-h3">You Might Also Love</h2>
+      </div>
+      <div class="products-grid" id="relatedProductsGrid"></div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-mark">☀️</div><span class="logo-text">Sunzohor</span></div>
+        <p>Juba's premier online store for viral car accessories and baby products.</p>
+        <address style="font-style:normal;"><p style="font-size:.85rem;color:var(--clr-text-3);">📍 Juba, South Sudan 🇸🇸 | 📞 +211 920 000 000</p></address>
+        <div class="footer-social"><a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="WhatsApp">💬</a></div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html?cat=car">🚗 Car</a></li><li><a href="shop.html?cat=baby">👶 Baby</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html#faq">FAQ</a></li><li><a href="contact.html#shipping">Shipping</a></li><li><a href="contact.html#returns">Returns</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sunzohor. Made with ❤️ in Juba 🇸🇸</p>
+      <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top" style="opacity:0;pointer-events:none;">↑</button>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const params    = new URLSearchParams(window.location.search);
+  const productId = params.get('id');
+  const { getProductById, getProductsByCategory, getDiscountPercent, formatCurrency, renderStars, formatReviews } = window.SUNZOHOR.products;
+  const { renderProductGrid, addToCart, toggleWishlist, showToast } = window.SUNZOHOR.ui;
+
+  if (!productId) {
+    window.location.href = 'shop.html';
+    return;
+  }
+
+  const product = getProductById(productId);
+  if (!product) {
+    window.location.href = 'shop.html';
+    return;
+  }
+
+  /* Update page meta */
+  document.title = `${product.name} — Sunzohor`;
+  document.querySelector('meta[name="description"]').setAttribute('content', product.description);
+  document.getElementById('breadcrumbProduct').textContent = product.shortName;
+
+  const discount = getDiscountPercent(product);
+  const inWishlist = window.SUNZOHOR.wishlist.has(product.id);
+
+  /* Render product detail */
+  const content = document.getElementById('productDetailContent');
+  content.innerHTML = `
+    <div class="product-gallery">
+      <div class="product-gallery-main" style="background: linear-gradient(135deg, ${product.color}12, ${product.color}04);">
+        <span style="font-size:9rem; filter: drop-shadow(0 16px 48px ${product.color}80); animation: float 4s ease-in-out infinite;">${product.emoji}</span>
+        ${product.badge ? `<div style="position:absolute;top:16px;left:16px;"><span class="badge badge-${product.badge}">${product.badgeText}</span></div>` : ''}
+      </div>
+      <!-- Thumbnails Row (decorative) -->
+      <div style="display:flex; gap:var(--space-3); margin-top:var(--space-3);">
+        ${[1,2,3,4].map(() => `
+          <div style="width:80px;height:80px;border-radius:var(--radius-lg);background:var(--clr-surface);border:1px solid var(--clr-border);display:flex;align-items:center;justify-content:center;font-size:1.5rem;cursor:pointer;transition:border-color 0.2s;" onmouseenter="this.style.borderColor='var(--clr-primary)'" onmouseleave="this.style.borderColor='var(--clr-border)'">${product.emoji}</div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div>
+      <!-- Category Tag -->
+      <span class="product-card-category ${product.category}" style="font-size:.8rem;display:inline-block;margin-bottom:var(--space-3);">
+        ${product.category === 'car' ? '🚗 Car Accessories' : '👶 Baby Products'}
+      </span>
+
+      <h1 style="font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.25rem);font-weight:900;margin-bottom:var(--space-3);line-height:1.2;">
+        ${product.name}
+      </h1>
+
+      <!-- Rating Row -->
+      <div style="display:flex;align-items:center;gap:var(--space-4);margin-bottom:var(--space-5);">
+        <div class="product-card-rating" style="font-size:.95rem;">
+          <span class="stars" style="font-size:1rem;">${renderStars(product.rating)}</span>
+          <strong>${product.rating}</strong>
+          <span style="color:var(--clr-text-3);">(${formatReviews(product.reviews)} reviews)</span>
+        </div>
+        <span style="height:16px;width:1px;background:var(--clr-border);"></span>
+        <span style="font-size:.85rem;color:var(--clr-success);">✅ ${product.inStock ? 'In Stock' : 'Out of Stock'}</span>
+      </div>
+
+      <!-- Price -->
+      <div style="display:flex;align-items:baseline;gap:var(--space-3);margin-bottom:var(--space-6);flex-wrap:wrap;">
+        <span class="product-detail-price">${formatCurrency(product.price)}</span>
+        ${product.originalPrice ? `
+          <span class="product-detail-original">${formatCurrency(product.originalPrice)}</span>
+          <span class="product-detail-save badge badge-new">Save ${discount}%</span>
+        ` : ''}
+      </div>
+
+      <!-- Description -->
+      <p style="color:var(--clr-text-2);line-height:1.8;margin-bottom:var(--space-6);font-size:.9375rem;">
+        ${product.description}
+      </p>
+
+      <!-- Features -->
+      <div style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-xl);padding:var(--space-5);margin-bottom:var(--space-6);">
+        <h3 style="font-family:var(--font-display);font-weight:700;font-size:1rem;margin-bottom:var(--space-4);">✨ Key Features</h3>
+        <ul class="product-features-list">
+          ${product.features.map(f => `<li>${f}</li>`).join('')}
+        </ul>
+      </div>
+
+      <!-- Quantity + Add to Cart -->
+      <div class="product-actions-row" style="margin-top:var(--space-5);">
+        <div class="qty-stepper" id="qtyStepperPD">
+          <button class="qty-btn" id="qtyDecrease" aria-label="Decrease quantity">−</button>
+          <input type="number" class="qty-num" id="qtyInput" value="1" min="1" max="99" aria-label="Quantity">
+          <button class="qty-btn" id="qtyIncrease" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="btn btn-primary btn-lg" id="addToCartBtn" style="flex:1;">
+          <span>🛒</span> Add to Cart
+        </button>
+        <button class="btn btn-icon btn-outline ${inWishlist ? 'active' : ''}" id="wishlistBtnPD" aria-label="${inWishlist ? 'Remove from wishlist' : 'Add to wishlist'}" title="Wishlist">
+          ${inWishlist ? '❤️' : '🤍'}
+        </button>
+      </div>
+
+      <!-- Payment info -->
+      <div style="margin-top:var(--space-6);padding:var(--space-4);background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.2);border-radius:var(--radius-lg);">
+        <p style="font-size:.85rem;color:var(--clr-success);margin-bottom:var(--space-2);font-weight:600;">✅ Trusted Checkout</p>
+        <div style="display:flex;flex-wrap:wrap;gap:var(--space-4);font-size:.8rem;color:var(--clr-text-2);">
+          <span>📱 M-Pesa & Airtel Money</span>
+          <span>💵 Cash on Delivery</span>
+          <span>🚚 Free Juba Delivery (orders $50+)</span>
+          <span>↩️ 30-Day Returns</span>
+        </div>
+      </div>
+
+      <!-- Share -->
+      <div style="margin-top:var(--space-5);display:flex;align-items:center;gap:var(--space-3);">
+        <span style="font-size:.85rem;color:var(--clr-text-3);">Share:</span>
+        <button class="btn btn-ghost btn-sm" onclick="navigator.clipboard?.writeText(window.location.href); window.SUNZOHOR.ui.showToast({title:'Link copied!',type:'success'});" aria-label="Copy link">🔗 Copy Link</button>
+        <a href="https://wa.me/?text=${encodeURIComponent('Check out this product on Sunzohor: ' + product.name)}" class="btn btn-ghost btn-sm" target="_blank" rel="noopener" aria-label="Share on WhatsApp">💬 WhatsApp</a>
+      </div>
+    </div>
+  `;
+
+  /* Qty stepper */
+  const qtyInput   = document.getElementById('qtyInput');
+  document.getElementById('qtyDecrease')?.addEventListener('click', () => {
+    if (+qtyInput.value > 1) qtyInput.value--;
+  });
+  document.getElementById('qtyIncrease')?.addEventListener('click', () => {
+    if (+qtyInput.value < 99) qtyInput.value++;
+  });
+
+  /* Add to cart */
+  document.getElementById('addToCartBtn')?.addEventListener('click', () => {
+    const qty = +qtyInput.value || 1;
+    window.SUNZOHOR.cart.add(productId, qty);
+    window.SUNZOHOR.ui.showToast({
+      title: '🛒 Added to cart!',
+      message: `${product.shortName} × ${qty}`,
+      type: 'success',
+    });
+    window.SUNZOHOR.ui.updateCartBadge();
+  });
+
+  /* Wishlist */
+  document.getElementById('wishlistBtnPD')?.addEventListener('click', function() {
+    const added = window.SUNZOHOR.wishlist.toggle(productId);
+    this.textContent = added ? '❤️' : '🤍';
+    this.classList.toggle('active', added);
+    window.SUNZOHOR.ui.showToast({
+      title: added ? 'Added to wishlist ❤️' : 'Removed from wishlist',
+      message: product.shortName,
+      type: added ? 'success' : 'info',
+    });
+    window.SUNZOHOR.ui.updateWishlistBadge();
+  });
+
+  /* Related products */
+  const related = getProductsByCategory(product.category)
+    .filter(p => p.id !== product.id)
+    .slice(0, 4);
+  renderProductGrid('relatedProductsGrid', related);
+});
+</script>
+</body>
+</html>

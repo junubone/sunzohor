@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunzohor — Juba's premier online store for viral car accessories and baby convenience products. Shop trending dash cams, RGB LED kits, rotating car seats, smart monitors, and more. Delivered across South Sudan.">
+  <meta name="keywords" content="car accessories Juba, baby products South Sudan, dash cam, car LED lighting, baby carrier, rotating car seat, Sunzohor">
+  <meta property="og:title" content="Sunzohor — Car & Baby Store | Juba, South Sudan">
+  <meta property="og:description" content="Juba's #1 online store for car accessories and baby convenience products. Trending viral products delivered to your door.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#7c3aed">
+  <title>Sunzohor — Car Accessories & Baby Products | Juba, South Sudan</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<!-- ── Announcement Bar ── -->
+<div class="announcement-bar" role="banner" aria-label="Promotions">
+  <div class="announcement-track" aria-hidden="true">
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🔥 New Arrivals: Smart 4K Dash Cam & Rotating Car Seat</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off your first order</span>
+    <span class="announcement-item">⭐ Trusted by 10,000+ families across South Sudan</span>
+    <span class="announcement-item">📞 Call us: +211 920 000 000 | WhatsApp available</span>
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🔥 New Arrivals: Smart 4K Dash Cam & Rotating Car Seat</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off your first order</span>
+    <span class="announcement-item">⭐ Trusted by 10,000+ families across South Sudan</span>
+    <span class="announcement-item">📞 Call us: +211 920 000 000 | WhatsApp available</span>
+  </div>
+</div>
+
+<!-- ── Navbar ── -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar-inner">
+
+    <!-- Logo -->
+    <a href="index.html" class="navbar-logo" aria-label="Sunzohor Home">
+      <div class="logo-mark" aria-hidden="true">☀️</div>
+      <div>
+        <span class="logo-text">Sunzohor</span>
+        <span class="logo-sub">Juba, South Sudan 🇸🇸</span>
+      </div>
+    </a>
+
+    <!-- Links -->
+    <div class="navbar-links" role="list">
+      <a href="index.html" role="listitem">Home</a>
+      <a href="shop.html" role="listitem">Shop</a>
+      <a href="shop.html?cat=car" role="listitem">🚗 Car</a>
+      <a href="shop.html?cat=baby" role="listitem">👶 Baby</a>
+      <a href="about.html" role="listitem">About</a>
+      <a href="contact.html" role="listitem">Contact</a>
+    </div>
+
+    <!-- Search -->
+    <div class="navbar-search">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input
+        type="search"
+        id="navSearch"
+        placeholder="Search products..."
+        aria-label="Search products"
+        autocomplete="off"
+      >
+    </div>
+
+    <!-- Actions -->
+    <div class="navbar-actions">
+      <a href="shop.html" class="navbar-icon-btn" aria-label="Wishlist" title="Wishlist">
+        🤍
+        <span class="count-badge wishlist-count" style="display:none">0</span>
+      </a>
+      <a href="cart.html" class="navbar-icon-btn" aria-label="Shopping cart" title="Cart" id="cartNavBtn">
+        🛒
+        <span class="count-badge cart-count" style="display:none">0</span>
+      </a>
+    </div>
+
+    <!-- Hamburger -->
+    <button class="navbar-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Mobile navigation">
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="shop.html">🛍️ All Products</a>
+    <a href="shop.html?cat=car">🚗 Car Accessories</a>
+    <a href="shop.html?cat=baby">👶 Baby Products</a>
+    <a href="about.html">ℹ️ About Us</a>
+    <a href="contact.html">📞 Contact</a>
+  </div>
+  <div class="navbar-search" style="max-width:100%">
+    <span class="search-icon">🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search products..." aria-label="Mobile search">
+  </div>
+</div>
+
+<main style="padding-top: var(--navbar-h);" id="main-content">
+
+  <!-- ══════════════════════════════
+       HERO SECTION
+  ══════════════════════════════ -->
+  <section class="hero-section" id="hero" aria-label="Hero banner">
+    <div class="hero-bg">
+      <img src="assets/images/hero_banner.png" alt="Sunzohor — Car and Baby Products" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+      <div class="hero-orbs">
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-orb orb-3"></div>
+      </div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-left">
+        <div class="hero-badge animate-fade-up" data-animate>
+          <span>🇸🇸</span> Proudly Serving Juba, South Sudan
+        </div>
+
+        <h1 class="hero-title animate-fade-up delay-100" data-animate>
+          Drive Smart.<br>
+          <span class="text-gradient">Parent Smarter.</span>
+        </h1>
+
+        <p class="hero-subtitle animate-fade-up delay-200" data-animate>
+          Juba's #1 destination for trending car accessories and premium baby convenience products. Curated from global viral hits — delivered to your door.
+        </p>
+
+        <div class="hero-actions animate-fade-up delay-300" data-animate>
+          <a href="shop.html" class="btn btn-primary btn-lg" id="heroShopBtn">
+            <span>🛍️</span> Shop Now
+          </a>
+          <a href="shop.html?cat=car" class="btn btn-outline btn-lg" id="heroCarBtn">
+            <span>🚗</span> Car Accessories
+          </a>
+          <a href="shop.html?cat=baby" class="btn btn-outline btn-lg" id="heroBabyBtn">
+            <span>👶</span> Baby Products
+          </a>
+        </div>
+
+        <div class="hero-stats animate-fade-up delay-400" data-animate>
+          <div class="hero-stat">
+            <span class="hero-stat-num" id="counterProducts">24</span>
+            <span class="hero-stat-label">Viral Products</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" id="counterCustomers">10K+</span>
+            <span class="hero-stat-label">Happy Customers</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">4.9⭐</span>
+            <span class="hero-stat-label">Average Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right animate-fade-up delay-200" data-animate>
+        <div class="hero-product-showcase">
+          <div class="showcase-card showcase-main animate-float">
+            <div class="showcase-emoji">📹</div>
+            <div class="showcase-info">
+              <span class="showcase-name">Smart 4K Dash Cam</span>
+              <span class="showcase-price">$89</span>
+            </div>
+            <span class="badge badge-viral">🔥 Viral</span>
+          </div>
+          <div class="showcase-card showcase-secondary" style="animation-delay:1s">
+            <div class="showcase-emoji">🔄</div>
+            <div class="showcase-info">
+              <span class="showcase-name">360° Rotating Car Seat</span>
+              <span class="showcase-price">$299</span>
+            </div>
+            <span class="badge badge-hot">Hot</span>
+          </div>
+          <div class="showcase-card showcase-third animate-float" style="animation-delay:2s">
+            <div class="showcase-emoji">💡</div>
+            <div class="showcase-info">
+              <span class="showcase-name">RGB LED Interior Kit</span>
+              <span class="showcase-price">$35</span>
+            </div>
+            <span class="badge badge-viral">🚀 Viral</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       TRUST BADGES
+  ══════════════════════════════ -->
+  <section class="section-sm" aria-label="Why shop with us">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-badge" data-animate style="animation: fadeUp 0.6s both 0.1s;">
+          <div class="trust-badge-icon">🚚</div>
+          <div class="trust-badge-text">
+            <h4>Free Juba Delivery</h4>
+            <p>Free delivery on all orders over $50 within Juba city limits</p>
+          </div>
+        </div>
+        <div class="trust-badge" data-animate style="animation: fadeUp 0.6s both 0.2s;">
+          <div class="trust-badge-icon">🛡️</div>
+          <div class="trust-badge-text">
+            <h4>1-Year Warranty</h4>
+            <p>All products covered by manufacturer warranty & our guarantee</p>
+          </div>
+        </div>
+        <div class="trust-badge" data-animate style="animation: fadeUp 0.6s both 0.3s;">
+          <div class="trust-badge-icon">📱</div>
+          <div class="trust-badge-text">
+            <h4>Mobile Money</h4>
+            <p>Pay with M-Pesa, Airtel Money, or Cash on Delivery</p>
+          </div>
+        </div>
+        <div class="trust-badge" data-animate style="animation: fadeUp 0.6s both 0.4s;">
+          <div class="trust-badge-icon">↩️</div>
+          <div class="trust-badge-text">
+            <h4>Easy Returns</h4>
+            <p>30-day hassle-free returns on all products, no questions asked</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       CATEGORIES
+  ══════════════════════════════ -->
+  <section class="section" id="categories" aria-label="Product categories">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">
+          <span>🗂️</span> Browse by Category
+        </div>
+        <h2 class="text-h2">Shop What You <span class="text-gradient">Need</span></h2>
+        <p>From high-tech car upgrades to essential baby gear — we've curated only the best viral products.</p>
+      </div>
+
+      <div class="categories-grid">
+        <a href="shop.html?cat=car" class="category-card" id="catCarCard" aria-label="Car Accessories — 12 products">
+          <img src="assets/images/cat_car.png" alt="Car Accessories" class="category-card-bg">
+          <div class="category-card-body">
+            <span class="category-card-icon" aria-hidden="true">🚗</span>
+            <div class="category-card-title">Car Accessories</div>
+            <div class="category-card-count">12 trending products</div>
+          </div>
+          <div class="category-card-arrow" aria-hidden="true">→</div>
+          <div class="category-glow car-glow"></div>
+        </a>
+
+        <a href="shop.html?cat=baby" class="category-card" id="catBabyCard" aria-label="Baby Products — 12 products">
+          <img src="assets/images/cat_baby.png" alt="Baby Convenience Products" class="category-card-bg">
+          <div class="category-card-body">
+            <span class="category-card-icon" aria-hidden="true">👶</span>
+            <div class="category-card-title">Baby Convenience</div>
+            <div class="category-card-count">12 viral products</div>
+          </div>
+          <div class="category-card-arrow" aria-hidden="true">→</div>
+          <div class="category-glow baby-glow"></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FEATURED PRODUCTS
+  ══════════════════════════════ -->
+  <section class="section" id="featured" aria-label="Featured products">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">
+          <span>🔥</span> Viral &amp; Trending
+        </div>
+        <h2 class="text-h2">Products Everyone's <span class="text-gradient">Talking About</span></h2>
+        <p>Handpicked from global bestsellers and TikTok-viral hits — the products people can't stop buying.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="product-tabs" role="tablist" aria-label="Filter products">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-filter="all" id="tabAll">All Products</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-filter="car" id="tabCar">🚗 Car</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-filter="baby" id="tabBaby">👶 Baby</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-filter="hot" id="tabHot">🔥 Hot Deals</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="featuredProductsGrid" aria-live="polite">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="text-center" style="margin-top: var(--space-10);">
+        <a href="shop.html" class="btn btn-outline btn-lg" id="viewAllBtn">
+          View All 24 Products →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       HOW IT WORKS
+  ══════════════════════════════ -->
+  <section class="section how-it-works" aria-label="How ordering works">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow"><span>📦</span> Simple Process</div>
+        <h2 class="text-h2">Order in <span class="text-gradient">3 Easy Steps</span></h2>
+        <p>Getting your products delivered in Juba has never been simpler.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card" data-animate>
+          <div class="step-number">01</div>
+          <div class="step-icon">🛍️</div>
+          <h3>Browse & Choose</h3>
+          <p>Explore our curated collection of viral car accessories and baby products. Filter by category, price, or rating.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step-card" data-animate style="animation-delay:.15s">
+          <div class="step-number">02</div>
+          <div class="step-icon">📱</div>
+          <h3>Order & Pay</h3>
+          <p>Add to cart and checkout with Mobile Money (M-Pesa / Airtel), bank transfer, or Cash on Delivery.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step-card" data-animate style="animation-delay:.3s">
+          <div class="step-number">03</div>
+          <div class="step-icon">🚚</div>
+          <h3>Get Delivered</h3>
+          <p>We deliver right to your address in Juba. Track your order via WhatsApp. Same-day delivery available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       WHY SUNZOHOR
+  ══════════════════════════════ -->
+  <section class="section why-sunzohor" aria-label="Why choose Sunzohor">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-content">
+          <div class="eyebrow"><span>🇸🇸</span> Our Story</div>
+          <h2 class="text-h2">Built for <span class="text-gradient">Juba Families</span></h2>
+          <p style="color:var(--clr-text-2); margin: var(--space-4) 0; line-height:1.8;">
+            Sunzohor was founded in Juba, South Sudan with one mission: bring the world's best-reviewed car accessories and baby products to South Sudanese families at fair prices, with local support.
+          </p>
+          <p style="color:var(--clr-text-2); margin-bottom: var(--space-6); line-height:1.8;">
+            Every product in our catalog is researched from global viral trends — the items getting millions of views on TikTok, featured in Forbes, and recommended by pediatricians and motoring experts worldwide.
+          </p>
+          <div class="why-features">
+            <div class="why-feature">
+              <span class="why-feature-icon">✅</span>
+              <span>Globally sourced, locally delivered</span>
+            </div>
+            <div class="why-feature">
+              <span class="why-feature-icon">✅</span>
+              <span>Arabic & English customer support</span>
+            </div>
+            <div class="why-feature">
+              <span class="why-feature-icon">✅</span>
+              <span>Authentic products with warranty</span>
+            </div>
+            <div class="why-feature">
+              <span class="why-feature-icon">✅</span>
+              <span>Mobile Money & Cash on Delivery</span>
+            </div>
+          </div>
+          <a href="about.html" class="btn btn-primary" style="margin-top:var(--space-6);" id="aboutUsBtn">
+            Learn Our Story →
+          </a>
+        </div>
+
+        <div class="why-stats-panel">
+          <div class="why-stat-card">
+            <div class="why-stat-num" id="statProducts">24</div>
+            <div class="why-stat-label">Viral Products</div>
+          </div>
+          <div class="why-stat-card">
+            <div class="why-stat-num">10K+</div>
+            <div class="why-stat-label">Orders Delivered</div>
+          </div>
+          <div class="why-stat-card">
+            <div class="why-stat-num">4.9⭐</div>
+            <div class="why-stat-label">Customer Rating</div>
+          </div>
+          <div class="why-stat-card">
+            <div class="why-stat-num">3</div>
+            <div class="why-stat-label">Years in Juba</div>
+          </div>
+          <div class="why-badge-panel">
+            <div class="why-badge-item">
+              <span>🚚</span> Same-Day Delivery Available
+            </div>
+            <div class="why-badge-item">
+              <span>📱</span> WhatsApp Order Tracking
+            </div>
+            <div class="why-badge-item">
+              <span>🛡️</span> 30-Day Returns
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════ -->
+  <section class="section testimonials-section" aria-label="Customer testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow"><span>💬</span> Customer Stories</div>
+        <h2 class="text-h2">What Juba <span class="text-gradient">Is Saying</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card" data-animate>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <blockquote class="testimonial-text">
+            "The RGB LED kit completely transformed my car interior. My friends couldn't believe it. Delivery was fast and the product is exactly as described. Will definitely order again!"
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AM</div>
+            <div>
+              <div class="testimonial-name">Ahmed M.</div>
+              <div class="testimonial-location">Juba, Central Equatoria</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card" data-animate style="animation-delay:.15s">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <blockquote class="testimonial-text">
+            "As a new mom, the 360° rotating car seat changed everything. Buckling my baby used to take 10 minutes — now it's 30 seconds! Customer service was amazing and answered all my questions on WhatsApp."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #ec4899, #a855f7);">SA</div>
+            <div>
+              <div class="testimonial-name">Sara A.</div>
+              <div class="testimonial-location">Juba, South Sudan</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card" data-animate style="animation-delay:.3s">
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <blockquote class="testimonial-text">
+            "Ordered the dash cam and tire inflator together. Both arrived next day, perfectly packaged. The dash cam footage quality is incredible — saved me from a false insurance claim last month!"
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #0ea5e9, #7c3aed);">DK</div>
+            <div>
+              <div class="testimonial-name">David K.</div>
+              <div class="testimonial-location">Juba, South Sudan</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       NEWSLETTER
+  ══════════════════════════════ -->
+  <section class="section newsletter-section" aria-label="Newsletter signup">
+    <div class="container">
+      <div class="newsletter-card">
+        <div class="newsletter-orb" aria-hidden="true"></div>
+        <div class="newsletter-content">
+          <div class="eyebrow" style="justify-content:center;"><span>📧</span> Stay Updated</div>
+          <h2 class="text-h2 text-center">Get Exclusive Deals &<br><span class="text-gradient">Early Access</span></h2>
+          <p class="text-center text-muted" style="max-width:450px; margin: var(--space-4) auto;">
+            Join 5,000+ Juba shoppers. Get notified of new arrivals, flash sales, and exclusive promo codes.
+          </p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input
+              type="email"
+              placeholder="Your email address..."
+              class="form-input newsletter-input"
+              id="newsletterEmail"
+              required
+              aria-label="Email address for newsletter"
+            >
+            <button type="submit" class="btn btn-primary" id="newsletterSubmitBtn">
+              Subscribe 🚀
+            </button>
+          </form>
+          <p class="text-xs text-faint text-center" style="margin-top:var(--space-3);">
+            No spam, ever. Unsubscribe at any time.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-mark" aria-hidden="true">☀️</div>
+          <span class="logo-text">Sunzohor</span>
+        </div>
+        <p>
+          Juba's premier online store for viral car accessories and baby convenience products. Trusted by over 10,000 South Sudanese families.
+        </p>
+        <address style="font-style:normal; margin-bottom: var(--space-4);">
+          <p style="font-size:.85rem; color:var(--clr-text-3);">📍 Juba, Central Equatoria, South Sudan 🇸🇸</p>
+          <p style="font-size:.85rem; color:var(--clr-text-3);">📞 +211 920 000 000</p>
+          <p style="font-size:.85rem; color:var(--clr-text-3);">📧 hello@sunzohor.com</p>
+        </address>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="YouTube">📺</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?cat=car">🚗 Car Accessories</a></li>
+          <li><a href="shop.html?cat=baby">👶 Baby Products</a></li>
+          <li><a href="shop.html?filter=hot">🔥 Hot Deals</a></li>
+          <li><a href="shop.html?filter=new">✨ New Arrivals</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Sunzohor</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html#careers">Careers</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="contact.html#partner">Partner With Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="contact.html#shipping">Shipping Info</a></li>
+          <li><a href="contact.html#returns">Returns</a></li>
+          <li><a href="contact.html#warranty">Warranty</a></li>
+          <li><a href="contact.html#track">Track Order</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Sunzohor. All rights reserved. Made with ❤️ in Juba, South Sudan 🇸🇸</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top" style="opacity:0; pointer-events:none;">
+  ↑
+</button>
+
+<!-- Scripts -->
+<script src="assets/js/products.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+  /* Homepage-specific JS */
+  document.addEventListener('DOMContentLoaded', function() {
+    const { getFeaturedProducts, getProductsByCategory, PRODUCTS } = window.SUNZOHOR.products;
+    const { renderProductGrid } = window.SUNZOHOR.ui;
+
+    /* Render initial featured products */
+    let currentFilter = 'all';
+    function renderFeatured(filter) {
+      let products;
+      if (filter === 'all') {
+        products = PRODUCTS.filter(p => p.badge === 'viral' || p.badge === 'hot').slice(0, 8);
+      } else if (filter === 'hot') {
+        products = PRODUCTS.filter(p => p.badge === 'hot').slice(0, 8);
+      } else {
+        products = getProductsByCategory(filter).slice(0, 8);
+      }
+      renderProductGrid('featuredProductsGrid', products);
+    }
+    renderFeatured('all');
+
+    /* Tab switching */
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        this.classList.add('active');
+        this.setAttribute('aria-selected', 'true');
+        const filter = this.dataset.filter;
+        const grid = document.getElementById('featuredProductsGrid');
+        grid.style.opacity = '0';
+        setTimeout(() => {
+          renderFeatured(filter);
+          grid.style.opacity = '1';
+        }, 200);
+      });
+    });
+  });
+</script>
+</body>
+</html>

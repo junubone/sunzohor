@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop all car accessories and baby convenience products at Sunzohor. Filter by category, price, and rating. Fast delivery in Juba, South Sudan.">
+  <title>Shop All Products — Sunzohor | Juba, South Sudan</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announcement-bar" role="banner">
+  <div class="announcement-track" aria-hidden="true">
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off your first order</span>
+    <span class="announcement-item">🔥 24 Viral Products — Car & Baby</span>
+    <span class="announcement-item">📞 WhatsApp: +211 920 000 000</span>
+    <span class="announcement-item">🚀 Free Delivery within Juba on orders over $50</span>
+    <span class="announcement-item">🎁 Use code JUBA10 for 10% off your first order</span>
+    <span class="announcement-item">🔥 24 Viral Products — Car & Baby</span>
+    <span class="announcement-item">📞 WhatsApp: +211 920 000 000</span>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo" aria-label="Sunzohor Home">
+      <div class="logo-mark" aria-hidden="true">☀️</div>
+      <div>
+        <span class="logo-text">Sunzohor</span>
+        <span class="logo-sub">Juba, South Sudan 🇸🇸</span>
+      </div>
+    </a>
+    <div class="navbar-links" role="list">
+      <a href="index.html" role="listitem">Home</a>
+      <a href="shop.html" role="listitem" class="active">Shop</a>
+      <a href="shop.html?cat=car" role="listitem">🚗 Car</a>
+      <a href="shop.html?cat=baby" role="listitem">👶 Baby</a>
+      <a href="about.html" role="listitem">About</a>
+      <a href="contact.html" role="listitem">Contact</a>
+    </div>
+    <div class="navbar-search">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input type="search" id="navSearch" placeholder="Search products..." aria-label="Search products" autocomplete="off">
+    </div>
+    <div class="navbar-actions">
+      <a href="#" class="navbar-icon-btn" aria-label="Wishlist">🤍<span class="count-badge wishlist-count" style="display:none">0</span></a>
+      <a href="cart.html" class="navbar-icon-btn" aria-label="Cart">🛒<span class="count-badge cart-count" style="display:none">0</span></a>
+    </div>
+    <button class="navbar-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="shop.html">🛍️ All Products</a>
+    <a href="shop.html?cat=car">🚗 Car Accessories</a>
+    <a href="shop.html?cat=baby">👶 Baby Products</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="contact.html">📞 Contact</a>
+  </div>
+</div>
+
+<main style="padding-top: var(--navbar-h);">
+
+  <!-- Shop Header -->
+  <div class="shop-page-header">
+    <div class="container">
+      <nav aria-label="Breadcrumb" style="font-size:.85rem; color:var(--clr-text-3); margin-bottom:var(--space-4);">
+        <a href="index.html" style="color:var(--clr-text-3);">Home</a>
+        <span style="margin:0 var(--space-2);">/</span>
+        <span style="color:var(--clr-text);" id="breadcrumbCurrent">All Products</span>
+      </nav>
+      <h1 class="text-h2" id="shopPageTitle">All Products</h1>
+      <p style="color:var(--clr-text-2); margin-top:var(--space-2);" id="shopPageDesc">
+        Explore our curated collection of viral car accessories and baby convenience products.
+      </p>
+    </div>
+  </div>
+
+  <!-- Shop Layout -->
+  <div class="container">
+    <div class="shop-layout">
+
+      <!-- Filter Sidebar -->
+      <aside class="filter-sidebar" aria-label="Product filters">
+        <div class="filter-group">
+          <div class="filter-group-title">Category</div>
+          <div style="display:flex; flex-direction:column; gap:var(--space-2);">
+            <label class="form-check">
+              <input type="radio" name="category" value="all" checked id="filterAll"> <span class="form-check-label">All Products (24)</span>
+            </label>
+            <label class="form-check">
+              <input type="radio" name="category" value="car" id="filterCar"> <span class="form-check-label">🚗 Car Accessories (12)</span>
+            </label>
+            <label class="form-check">
+              <input type="radio" name="category" value="baby" id="filterBaby"> <span class="form-check-label">👶 Baby Products (12)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Price Range</div>
+          <div class="price-range">
+            <input type="range" id="priceRange" min="0" max="400" value="400" step="5" aria-label="Maximum price">
+            <div class="price-range-labels">
+              <span>$0</span>
+              <span id="priceRangeVal">Up to $400</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Min Rating</div>
+          <div style="display:flex; flex-direction:column; gap:var(--space-2);">
+            <label class="form-check">
+              <input type="radio" name="rating" value="0" checked id="ratingAny"> <span class="form-check-label">Any rating</span>
+            </label>
+            <label class="form-check">
+              <input type="radio" name="rating" value="4" id="rating4"> <span class="form-check-label">⭐⭐⭐⭐ 4.0+</span>
+            </label>
+            <label class="form-check">
+              <input type="radio" name="rating" value="4.5" id="rating45"> <span class="form-check-label">⭐⭐⭐⭐⭐ 4.5+</span>
+            </label>
+            <label class="form-check">
+              <input type="radio" name="rating" value="4.8" id="rating48"> <span class="form-check-label">🏆 4.8+ (Elite)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Badges</div>
+          <div style="display:flex; flex-direction:column; gap:var(--space-2);">
+            <label class="form-check">
+              <input type="checkbox" id="filterViral"> <span class="form-check-label">🚀 Viral Products</span>
+            </label>
+            <label class="form-check">
+              <input type="checkbox" id="filterHot"> <span class="form-check-label">🔥 Hot Deals</span>
+            </label>
+            <label class="form-check">
+              <input type="checkbox" id="filterNew"> <span class="form-check-label">✨ New Arrivals</span>
+            </label>
+          </div>
+        </div>
+
+        <button class="btn btn-outline w-full" id="clearFiltersBtn" style="width:100%; margin-top:var(--space-2);">
+          Clear All Filters
+        </button>
+      </aside>
+
+      <!-- Products Area -->
+      <div>
+        <!-- Toolbar -->
+        <div class="shop-toolbar">
+          <p class="shop-result-count" id="resultCount" aria-live="polite">Showing 24 products</p>
+          <div style="display:flex; gap:var(--space-3); align-items:center;">
+            <!-- Mobile Filter Toggle -->
+            <button class="btn btn-ghost btn-sm" id="mobileFilterBtn" aria-label="Show filters" style="display:none;">
+              🔧 Filters
+            </button>
+            <label for="sortSelect" class="sr-only">Sort by</label>
+            <select class="sort-select" id="sortSelect" aria-label="Sort products">
+              <option value="default">⭐ Featured</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="rating">Highest Rated</option>
+              <option value="reviews">Most Reviewed</option>
+              <option value="discount">Best Discount</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Quick-Filter chips -->
+        <div class="product-tabs" role="tablist" id="categoryChips">
+          <button class="tab-btn active" role="tab" data-filter="all" id="chipAll">All</button>
+          <button class="tab-btn" role="tab" data-filter="car" id="chipCar">🚗 Car</button>
+          <button class="tab-btn" role="tab" data-filter="baby" id="chipBaby">👶 Baby</button>
+          <button class="tab-btn" role="tab" data-filter="viral" id="chipViral">🚀 Viral</button>
+          <button class="tab-btn" role="tab" data-filter="hot" id="chipHot">🔥 Hot</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="shopProductsGrid" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="logo-mark" aria-hidden="true">☀️</div><span class="logo-text">Sunzohor</span></div>
+        <p>Juba's premier online store for viral car accessories and baby convenience products.</p>
+        <address style="font-style:normal; margin-bottom:var(--space-4);">
+          <p style="font-size:.85rem; color:var(--clr-text-3);">📍 Juba, South Sudan 🇸🇸</p>
+          <p style="font-size:.85rem; color:var(--clr-text-3);">📞 +211 920 000 000</p>
+        </address>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?cat=car">🚗 Car</a></li>
+          <li><a href="shop.html?cat=baby">👶 Baby</a></li>
+          <li><a href="shop.html?filter=hot">🔥 Hot Deals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="contact.html#shipping">Shipping</a></li>
+          <li><a href="contact.html#returns">Returns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sunzohor. Made with ❤️ in Juba, South Sudan 🇸🇸</p>
+      <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top" style="opacity:0;pointer-events:none;">↑</button>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const { PRODUCTS, filterProducts, sortProducts, searchProducts } = window.SUNZOHOR.products;
+  const { renderProductGrid } = window.SUNZOHOR.ui;
+
+  let state = {
+    category: 'all',
+    maxPrice: 400,
+    minRating: 0,
+    sort: 'default',
+    search: '',
+    badges: [],
+  };
+
+  /* Parse URL params */
+  const params = new URLSearchParams(window.location.search);
+  const urlCat  = params.get('cat') || params.get('category');
+  const urlQ    = params.get('q');
+  const urlFilt = params.get('filter');
+
+  if (urlCat)  { state.category = urlCat; }
+  if (urlQ)    { state.search   = urlQ; }
+  if (urlFilt) { state.badges   = [urlFilt]; }
+
+  /* Update header based on category */
+  const titles = { car: '🚗 Car Accessories', baby: '👶 Baby Convenience', all: 'All Products' };
+  const descs  = {
+    car:  'High-tech car upgrades and viral accessories — dash cams, LED kits, wireless chargers, and more.',
+    baby: 'Premium baby convenience products — rotating car seats, smart monitors, wearable pumps, and more.',
+    all:  'Explore our curated collection of viral car accessories and baby convenience products.',
+  };
+  document.getElementById('shopPageTitle').textContent = state.search ? `Search: "${state.search}"` : (titles[state.category] || 'All Products');
+  document.getElementById('shopPageDesc').textContent  = descs[state.category] || descs.all;
+  document.getElementById('breadcrumbCurrent').textContent = titles[state.category] || 'All Products';
+
+  /* Sync sidebar radios */
+  const catRadio = document.querySelector(`input[name="category"][value="${state.category}"]`);
+  if (catRadio) catRadio.checked = true;
+
+  /* Active chip */
+  document.querySelectorAll('#categoryChips .tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.filter === state.category);
+  });
+
+  function getFiltered() {
+    let products = state.search ? searchProducts(state.search) : PRODUCTS;
+
+    if (state.category !== 'all') {
+      products = products.filter(p => p.category === state.category);
+    }
+    if (state.maxPrice < 400) {
+      products = products.filter(p => p.price <= state.maxPrice);
+    }
+    if (state.minRating > 0) {
+      products = products.filter(p => p.rating >= state.minRating);
+    }
+    if (state.badges.length > 0) {
+      products = products.filter(p => state.badges.some(b => p.badge === b));
+    }
+
+    products = sortProducts(products, state.sort);
+    return products;
+  }
+
+  function render() {
+    const filtered = getFiltered();
+    renderProductGrid('shopProductsGrid', filtered);
+    const countEl = document.getElementById('resultCount');
+    if (countEl) countEl.textContent = `Showing ${filtered.length} product${filtered.length !== 1 ? 's' : ''}`;
+  }
+
+  render();
+
+  /* Category radio change */
+  document.querySelectorAll('input[name="category"]').forEach(radio => {
+    radio.addEventListener('change', function() {
+      state.category = this.value;
+      /* sync chips */
+      document.querySelectorAll('#categoryChips .tab-btn').forEach(b =>
+        b.classList.toggle('active', b.dataset.filter === state.category));
+      render();
+    });
+  });
+
+  /* Price range */
+  const priceRangeEl = document.getElementById('priceRange');
+  const priceValEl   = document.getElementById('priceRangeVal');
+  if (priceRangeEl) {
+    priceRangeEl.addEventListener('input', function() {
+      state.maxPrice = +this.value;
+      priceValEl.textContent = state.maxPrice >= 400 ? 'Any price' : `Up to $${state.maxPrice}`;
+      render();
+    });
+  }
+
+  /* Rating radios */
+  document.querySelectorAll('input[name="rating"]').forEach(r => {
+    r.addEventListener('change', function() {
+      state.minRating = +this.value;
+      render();
+    });
+  });
+
+  /* Badge checkboxes */
+  ['filterViral','filterHot','filterNew'].forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('change', function() {
+      const badge = id.replace('filter','').toLowerCase();
+      if (this.checked) { if(!state.badges.includes(badge)) state.badges.push(badge); }
+      else              { state.badges = state.badges.filter(b => b !== badge); }
+      render();
+    });
+  });
+
+  /* Sort */
+  document.getElementById('sortSelect')?.addEventListener('change', function() {
+    state.sort = this.value;
+    render();
+  });
+
+  /* Chips */
+  document.querySelectorAll('#categoryChips .tab-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const filter = this.dataset.filter;
+      document.querySelectorAll('#categoryChips .tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      if (filter === 'viral' || filter === 'hot') {
+        state.category = 'all';
+        state.badges   = [filter];
+        document.querySelector('input[name="category"][value="all"]').checked = true;
+      } else {
+        state.category = filter;
+        state.badges   = [];
+        const r = document.querySelector(`input[name="category"][value="${filter}"]`);
+        if (r) r.checked = true;
+      }
+      render();
+    });
+  });
+
+  /* Clear filters */
+  document.getElementById('clearFiltersBtn')?.addEventListener('click', function() {
+    state = { category:'all', maxPrice:400, minRating:0, sort:'default', search:'', badges:[] };
+    priceRangeEl.value = 400;
+    priceValEl.textContent = 'Any price';
+    document.querySelector('input[name="category"][value="all"]').checked = true;
+    document.querySelector('input[name="rating"][value="0"]').checked    = true;
+    document.querySelectorAll('#categoryChips .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.filter==='all'));
+    document.getElementById('sortSelect').value = 'default';
+    ['filterViral','filterHot','filterNew'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.checked = false;
+    });
+    render();
+  });
+
+  /* Mobile filter show/hide */
+  const sidebar = document.querySelector('.filter-sidebar');
+  document.getElementById('mobileFilterBtn')?.addEventListener('click', () => {
+    if (sidebar) sidebar.style.display = sidebar.style.display === 'block' ? 'none' : 'block';
+  });
+});
+</script>
+</body>
+</html>
